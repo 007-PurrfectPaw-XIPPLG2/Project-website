@@ -6,7 +6,7 @@ font-family: Arial, sans-serif;
 }
 
 body {
-background: #fff;
+background: white;
 }
 
 /* Navbar */
@@ -16,6 +16,7 @@ padding: 15px 40px;
 display: flex;
 justify-content: space-between;
 align-items: center;
+background-color: #888888;
 border-bottom: 1px solid lightgray;
 }
 
